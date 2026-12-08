@@ -21,8 +21,8 @@
     <div class="osrs-card rounded--small bg--gray-75 p--1 flex flex--row lg:portrait:flex--col lg:portrait:py--3 flex--center gap--xsmall">
       <img class="image image-dither osrs-sprite osrs-cat-icon--sm w--[22px] h--[22px] lg:w--[36px] lg:h--[36px] lg:portrait:w--[56px] lg:portrait:h--[56px]" src="{{ osrs_icons[cat.icon] }}" alt="{{ cat.name }}">
       <div class="flex flex--col flex--center-x">
-        <span class="label label--small lg:label--large lg:portrait:label--base">{{ cat.name }}</span>
-        <span class="label label--small lg:label--large lg:portrait:label--base value--tnums">{{ cat.obtained }}/{{ cat.total }}</span>
+        <span class="label label--small lg:label--large lg:portrait:label--base label--inverted">{{ cat.name }}</span>
+        <span class="label label--small lg:label--large lg:portrait:label--base value--tnums 1bit:text-stroke 2bit:text-stroke">{{ cat.obtained }}/{{ cat.total }}</span>
       </div>
     </div>
     {% endfor %}
@@ -40,7 +40,7 @@
     </div>
     {% else %}
     <div class="flex flex--center p--1 w--full">
-      <span class="label label--small lg:label--large">No recent drops since initial sync</span>
+      <span class="label label--small lg:label--large label--inverted">No recent drops since initial sync</span>
     </div>
     {% endif %}
   </div>
