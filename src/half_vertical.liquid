@@ -18,7 +18,7 @@
     <img class="image image-dither osrs-sprite osrs-cat-icon--sm w--[22px] h--[22px] lg:w--[36px] lg:h--[36px] lg:portrait:w--[56px] lg:portrait:h--[56px]" src="{{ osrs_icons[cat.icon] }}" alt="{{ cat.name }}">
     <div class="osrs-flex-grow osrs-bar-wrap">
       {% capture cat_val %}{{ cat.obtained }}/{{ cat.total }}{% endcapture %}
-      {% render "osrs_progress_bar", bar_class: "progress-bar--xsmall", show_header: true, bar_label: cat.name, bar_value: cat_val, pct: cat.pct %}
+      {% render "osrs_progress_bar", bar_class: "progress-bar--xsmall", show_header: true, bar_label: cat.name, bar_value: cat_val, pct: cat.pct, label_class: "label--inverted", value_class: "1bit:text-stroke 2bit:text-stroke" %}
     </div>
   </div>
   {% endfor %}
@@ -46,7 +46,7 @@
     {% endif %}
     {% else %}
     <div class="flex flex--center p--1 w--full">
-      <span class="label label--small lg:label--large">No recent drops yet</span>
+      <span class="label label--small lg:label--large label--inverted">No recent drops yet</span>
     </div>
     {% endif %}
   </div>

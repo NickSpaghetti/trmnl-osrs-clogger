@@ -4,9 +4,9 @@
   <div class="grid grid--cols-5 portrait:grid--cols-6 gap--small w--full">
     {% for cat in categories %}
     <div class="osrs-card rounded--small bg--gray-75 p--2 flex flex--col flex--center-x gap--xsmall {% if forloop.index <= 3 %}portrait:col--span-2{% else %}portrait:col--span-3{% endif %}">
-      <span class="label label--small lg:label--large portrait:label--base text--center" data-clamp="1">{{ cat.name }}</span>
+      <span class="label label--small lg:label--large portrait:label--base label--inverted text--center" data-clamp="1">{{ cat.name }}</span>
       <img class="image image-dither osrs-sprite osrs-cat-icon w--[36px] h--[36px] portrait:w--[56px] portrait:h--[56px] lg:w--[56px] lg:h--[56px]" src="{{ osrs_icons[cat.icon] }}" alt="{{ cat.name }}">
-      <span class="value value--xxsmall lg:value--small portrait:value--small value--tnums text--center">{{ cat.obtained }}/{{ cat.total }}</span>
+      <span class="value value--xxsmall lg:value--small portrait:value--small value--tnums text--center 1bit:text-stroke 2bit:text-stroke">{{ cat.obtained }}/{{ cat.total }}</span>
       <div class="osrs-bar-wrap">
         {% render "osrs_progress_bar", bar_class: "progress-bar--small", show_header: false, pct: cat.pct %}
       </div>
@@ -65,7 +65,7 @@
       </div>
       {% else %}
       <div class="flex flex--center p--2">
-        <span class="description">No new drops logged since initial TempleOSRS sync.</span>
+        <span class="description 1bit:text-stroke 2bit:text-stroke">No new drops logged since initial TempleOSRS sync.</span>
       </div>
       {% endif %}
     </div>

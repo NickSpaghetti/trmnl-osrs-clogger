@@ -76,8 +76,8 @@
 <div class="progress-bar w--full {{ bar_class }}">
   {% if show_header %}
   <div class="content">
-    <span class="label label--small lg:label--large">{{ bar_label }}</span>
-    <span class="value value--xxsmall lg:value--small value--tnums">{{ bar_value }}</span>
+    <span class="label label--small lg:label--large{% if label_class %} {{ label_class }}{% endif %}">{{ bar_label }}</span>
+    <span class="value value--xxsmall lg:value--small value--tnums{% if value_class %} {{ value_class }}{% endif %}">{{ bar_value }}</span>
   </div>
   {% endif %}
   <div class="track">
